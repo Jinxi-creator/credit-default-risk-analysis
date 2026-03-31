@@ -113,6 +113,7 @@ This analysis can help financial institutions:
 	1.	Clone the repository
 	2.	Open the R script in RStudio
 	3.	Install required packages:
+```r
 install.packages(c("psych", "ggplot2"))
     4.  Run the script
 
