@@ -1,3 +1,4 @@
+"""
 📊 Credit Default Risk Analysis (R)
 
 📌 Project Overview
@@ -120,7 +121,7 @@ install.packages(c("psych", "ggplot2"))
 
 ⸻
 
-📁 Project Structure
+## 📁 Project Structure
 
 credit-default-risk-analysis/
 │
@@ -134,7 +135,6 @@ credit-default-risk-analysis/
 │   └── report.pdf
 │
 └── README.md
-
 
 ⸻
 
@@ -159,4 +159,4 @@ credit-default-risk-analysis/
 
 Jinxi Zhang
 Aspiring Data Analyst / Data Scientist
-
+"""
