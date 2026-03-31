@@ -3,9 +3,13 @@
 
 📌 Project Overview
 
-Credit risk assessment is a critical task for financial institutions, as loan defaults can lead to significant financial losses.
+Credit risk assessment is a critical task for financial institutions, as loan defaults can 
+lead to significant financial losses.
 
-This project develops an interpretable statistical model to identify key drivers of loan default and quantify their impact on default probability. The analysis combines statistical testing and logistic regression to provide actionable insights for risk management.
+This project develops an interpretable statistical model to identify key drivers of loan 
+default and quantify their impact on default probability. 
+The analysis combines statistical testing and logistic regression to provide actionable 
+insights for risk management.
 
 ⸻
 
@@ -113,7 +117,6 @@ This analysis can help financial institutions:
 	1.	Clone the repository
 	2.	Open the R script in RStudio
 	3.	Install required packages:
-```r
 install.packages(c("psych", "ggplot2"))
     4.  Run the script
 
